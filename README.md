@@ -1,104 +1,58 @@
-<div align="center">
+<p><picture>
+  <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/office-small.svg#still">
+  <source media="(max-width: 800px)" srcset="assets/office-small.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/office.svg#still">
+  <img src="assets/office.svg" width="100%" alt="A visitor pass: Abdelaziz Elbessa, Forward Deployed Engineer, here to see the spreadsheet. Behind it, a pixel-art office. I sit down with a team buried in paper, find the one file everything depends on, build a small working version, open the blinds, and stay to look after it.">
+</picture></p>
 
-<picture>
-  <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-small.svg#still">
-  <source media="(max-width: 800px)" srcset="assets/hero-small.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#still">
-  <img src="assets/hero.svg" width="100%" alt="Pixel-art winter night. Santa Claude, a terminal in a Santa suit, dances on a frozen pond under a timber gate that reads Bess Gates, 2027, while helpers ski and sled past and fireworks go off. His prompt says: make my GitHub feel like Christmas.">
-</picture>
+I'm a forward deployed engineer. I take a system from the spreadsheet to production, and I stay responsible for it.
 
-### `console.log("Framework Agnostic Backend Engineer")`
+I don't start with code. First I sit with the team and follow one piece of work from the first call to the last step, until I find the file everything depends on. Then we pick the problem that costs the most time. A small working version is in their hands within days. They try it, and we make it better from there.
 
-</div>
+### One ticket, start to finish
 
-## `whoami`
+<p><picture>
+  <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/ticket-small.svg#still">
+  <source media="(max-width: 800px)" srcset="assets/ticket-small.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ticket.svg#still">
+  <img src="assets/ticket.svg" width="100%" alt="Plan: I write down the open questions, get them answered and approve the plan. Isolate: every ticket gets its own copy of the code and the database. Build: small helpers work in parallel. Verify: I read every change and send one back. Hand off: the finished work is handed over.">
+</picture></p>
 
-```python
-class BessGates:
-    def __init__(self):
-        self.name = "Abdelaziz Elbessa"
-        self.role = "Backend Engineer @ KLIQ"
-        self.location = "Egypt 🇪🇬"
-        self.philosophy = "Master fundamentals, then frameworks"
-        
-    def current_stack(self):
-        return ["Python", "FastAPI", "PostgreSQL", "Redis", "SQLAlchemy"]
-    
-    def previous_adventures(self):
-        return {
-            "node_era": ["NestJS", "Express.js", "BullMQ", "TypeScript"],
-            "dotnet_era": ["ASP.NET Core", "Entity Framework", "C#", "SignalR"]
-        }
-    
-    def what_i_believe(self):
-        return """
-        Languages change. Frameworks die.
-        But OOP, SOLID, Data Structures, and clean architecture?
-        Those are forever.
-        """
-```
+I work with Claude Code every day, under my own plans and my own review. Give AI an unclear requirement and it picks one meaning and builds it well, instead of asking. So my plans start with the open questions.
 
-## `tree ./skills`
+Four things I still do by hand: I talk to people until I know what they really need, I approve every plan, I read every change before it's merged, and I run the cloud changes myself.
 
-The language is just a tool. The fundamentals are the roots.
+### What I work with
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/skills.svg#still"><img src="assets/skills.svg" width="100%" alt="Three Christmas trees: Python today, Node.js yesterday, C# and .NET before that. A toy train carries the databases and infrastructure past them, and the roots under the snow are the fundamentals."></picture>
+<p><picture>
+  <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/tools-small.svg#still">
+  <source media="(max-width: 800px)" srcset="assets/tools-small.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/tools.svg#still">
+  <img src="assets/tools.svg" width="100%" alt="A tool wall with TypeScript, Python, SQL, C#, PostgreSQL, Redis, Node.js, NestJS, FastAPI, .NET, React, Next.js, Playwright, pytest, Odoo, RabbitMQ, Claude Code, MCP, Docker, AWS, Google Cloud and Linux. I take down what the job needs. The captions say: The language is just a tool. Fundamentals are forever.">
+</picture></p>
 
 <details>
-<summary>The same tree as text</summary>
+<summary>The full list</summary>
 
-```
-./skills
-├── python            today
-│   ├── FastAPI
-│   ├── SQLAlchemy
-│   └── Alembic
-├── node.js           yesterday
-│   ├── NestJS
-│   ├── Express
-│   └── BullMQ
-├── dotnet            before that
-│   ├── C#
-│   ├── ASP.NET Core
-│   ├── EF Core
-│   └── SignalR
-├── train             databases and infrastructure
-│   ├── PostgreSQL, MySQL, SQL Server, MongoDB, Redis
-│   └── Docker, GCP, AWS
-└── roots             what actually matters
-    ├── OOP, SOLID, design patterns, clean architecture
-    ├── data structures, algorithms
-    └── microservices, REST APIs
-```
+- **Languages:** TypeScript, JavaScript, SQL, Python, C#
+- **Data:** PostgreSQL, Redis, data modelling, query tuning, migrations on live data, audit trails, Excel import and export
+- **Backend:** Node.js, Express, NestJS, FastAPI, ASP.NET Core, Prisma, TypeORM, SQLAlchemy, EF Core
+- **Frontend and testing:** React, Next.js, Tailwind CSS, WPF, Jest, Vitest, Playwright, pytest, xUnit
+- **Integrations:** Odoo, payment and delivery APIs, webhooks, OAuth, RabbitMQ, BullMQ, Cloud Tasks
+- **AI:** Claude Code (skills, sub-agents, workflows), MCP servers, OpenAI API, Whisper, Google Vision OCR
+- **Cloud:** Google Cloud, AWS, Docker, Linux, CI/CD
 
 </details>
 
-## `git log`
+### So, which part of your day goes wrong most often?
 
-1,051 contributions from January to 23 December 2026, one bar of ice per week. Git lists the newest commit first, so the ski run starts in December.
+<p><picture>
+  <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/seat-small.svg#still">
+  <source media="(max-width: 800px)" srcset="assets/seat-small.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/seat.svg#still">
+  <img src="assets/seat.svg" width="100%" alt="I sit by an open door at sunset with two glasses of tea on the table and an empty chair across from me. The captions say: This seat is free. Tea's on me.">
+</picture></p>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/year.svg#still"><img src="assets/year.svg" width="100%" alt="My weekly GitHub contributions in 2026 drawn as a snowy ski run at sunrise. Santa Claude skis down from December to January, and a chairlift carries everyone back up. A flag marks the best day, with 18 contributions in September."></picture>
+Tell me on [LinkedIn](https://linkedin.com/in/bess-gates). I also share what I learn about backend, AI tools and careers on [YouTube](https://youtube.com/@Bess_Gates), in Arabic, and I'm on [X](https://x.com/MrXroboT).
 
-## `ls ./under-the-tree`
-
-I create **educational content in Arabic** for developers: what I learn about backend development, AI tools, and career growth. The goal is to help junior developers level up.
-
-<div align="center">
-
-<a href="https://youtube.com/@Bess_Gates"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/youtube.svg#still"><img src="assets/youtube.svg" width="279" alt="YouTube"></picture></a><a href="https://linkedin.com/in/bess-gates"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/linkedin.svg#still"><img src="assets/linkedin.svg" width="279" alt="LinkedIn"></picture></a><a href="https://x.com/MrXroboT"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/x.svg#still"><img src="assets/x.svg" width="279" alt="X"></picture></a>
-
-</div>
-
-## `sleep`
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sleep.svg#still"><img src="assets/sleep.svg" width="100%" alt="Indoors by the fire, Santa Claude naps in an armchair beside a sleeping cat. The banner over the mantel says happy new year in Arabic, and the clock is a few minutes from 2027."></picture>
-
-<div align="center">
-
-```
-"أي لغة هتتعلمها، المهم تفهم الـ concepts صح"
-```
-
-![Visitors](https://komarev.com/ghpvc/?username=mrXrobot26&color=b81f38&style=flat-square&label=visitors)
-
-</div>
+![Visitor number](https://komarev.com/ghpvc/?username=mrXrobot26&color=b23a26&style=flat-square&label=visitor+no.)

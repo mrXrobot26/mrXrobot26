@@ -1,10 +1,7 @@
-"""Rebuild every picture on the profile:  python build.py [output folder]
+"""Redraw every picture on the profile:  python build.py [output folder]
 
-Standard library only. To refresh the ski run, save a new contributions.json first:
-
-  gh api graphql -f query='{ user(login:"mrXrobot26"){ contributionsCollection(
-    from:"2026-01-01T00:00:00Z", to:"2026-12-31T23:59:59Z"){ contributionCalendar{ totalContributions
-    weeks{ contributionDays{ date contributionCount } } } } } }' > contributions.json
+Standard library only. The small lamps on the wall and the hats on the helpers are
+for the holidays; python build.py --no-season draws everything without them.
 """
 import os
 import sys
@@ -13,27 +10,28 @@ from concurrent.futures import ProcessPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-import forest
+import flow
 import hero
-import indoors
-import slope
+import seat
+import wall
 
 
-def jobs(out):
-    p = lambda f: os.path.join(out, f)
-    return [
-        (hero.build, (p('hero.svg'),), {}),
-        (hero.build, (p('hero-small.svg'),), dict(view=(70, 0, 170, hero.H), chat=hero.SMALL)),
-        (forest.build, (p('skills.svg'),), {}),
-        (slope.build, (p('year.svg'),), {}),
-        (indoors.sleep, (p('sleep.svg'),), {}),
-        *[(indoors.gift, (p(f'{n.lower()}.svg'), n, *rest), {}) for n, *rest in indoors.GIFTS],
-    ]
+def draw(job, path, season):
+    for m in (flow, hero, seat, wall):
+        m.SEASON = season
+    fn, args = {
+        'office': (hero.build, (hero.WIDE,)), 'office-small': (hero.build, (hero.TALL,)),
+        'ticket': (flow.build, ()), 'ticket-small': (flow.build, (176,)),
+        'tools': (wall.build, ()), 'tools-small': (wall.build, (True,)),
+        'seat': (seat.build, ()), 'seat-small': (seat.build, (True,)),
+    }[job]
+    return job, fn(os.path.join(path, job + '.svg'), *args)
 
 
 if __name__ == '__main__':
-    target = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..'))
-    os.chdir(HERE)
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    target = os.path.abspath(args[0] if args else os.path.join(HERE, '..'))
+    jobs = ['office', 'office-small', 'ticket', 'ticket-small', 'tools', 'tools-small', 'seat', 'seat-small']
     with ProcessPoolExecutor(max_workers=4) as pool:
-        for f in [pool.submit(fn, *a, **k) for fn, a, k in jobs(target)]:
-            f.result()
+        for f in [pool.submit(draw, j, target, '--no-season' not in sys.argv) for j in jobs]:
+            print(*f.result())

@@ -1,8 +1,5 @@
 """A tiny pixel-art kit: draw on a grid, get compact SVG paths back."""
-import math
-import random
-
-from font import FONT5, SIGN
+from font import FONT5
 
 
 class Grid:
@@ -105,11 +102,6 @@ class Grid:
         g.px = [[table.get(c, c) if c else None for c in row] for row in self.px]
         return g
 
-    def tint(self, c):
-        g = Grid(self.w, self.h)
-        g.px = [[c if v else None for v in row] for row in self.px]
-        return g
-
     def flipped(self):
         g = Grid(self.w, self.h)
         g.px = [row[::-1] for row in self.px]
@@ -174,16 +166,6 @@ class Grid:
         return ''.join(f'<path fill="{c}" d="{path(rs, dx, dy)}"/>'
                        for c, rs in self.rects().items())
 
-    def png(self, name, k=8, bg='#0d1117'):
-        from PIL import Image
-        im = Image.new('RGB', (self.w, self.h), bg)
-        for y in range(self.h):
-            for x in range(self.w):
-                c = self.px[y][x]
-                if c:
-                    im.putpixel((x, y), tuple(int(c[i:i + 2], 16) for i in (1, 3, 5)))
-        im.resize((self.w * k, self.h * k), 0).save(name)
-
 
 def path(rects, dx=0, dy=0):
     """Rectangles as one path, using relative moves to stay small."""
@@ -198,20 +180,6 @@ def path(rects, dx=0, dy=0):
 
 def textw(s, font=FONT5, gap=1):
     return sum(len(font[ch][0]) + gap for ch in s) - gap
-
-
-def noise1(seed, n, knots, amp=1.0):
-    """Smooth 1-D noise of length n."""
-    r = random.Random(seed)
-    k = [r.random() for _ in range(knots + 2)]
-    out = []
-    for i in range(n):
-        t = i / n * knots
-        a = int(t)
-        f = t - a
-        f = f * f * (3 - 2 * f)
-        out.append((k[a] * (1 - f) + k[a + 1] * f) * amp)
-    return out
 
 
 def mix(a, b, t):

@@ -1,7 +1,7 @@
 """Assemble grids into one self-contained animated SVG (CSS only, no scripts, no fonts)."""
 import re
 
-from pix import Grid, path
+from pix import Grid
 
 
 class Doc:
