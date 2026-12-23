@@ -1,20 +1,15 @@
 <div align="center">
 
-```
- ____                  _____       _            
-| __ )  ___  ___ ___  / ____|__ _ | |_ ___  ___ 
-|  _ \ / _ \/ __/ __|| |  __/ _` || __/ _ \/ __|
-| |_) |  __/\__ \__ \| |_| | (_| || ||  __/\__ \
-|____/ \___||___/___/ \_____\__,_| \__\___||___/
-```
+<picture>
+  <source media="(max-width: 800px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-small.svg#still">
+  <source media="(max-width: 800px)" srcset="assets/hero-small.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#still">
+  <img src="assets/hero.svg" width="100%" alt="Pixel-art winter night. Santa Claude, a terminal in a Santa suit, dances on a frozen pond under a timber gate that reads Bess Gates, 2027, while helpers ski and sled past and fireworks go off. His prompt says: make my GitHub feel like Christmas.">
+</picture>
 
 ### `console.log("Framework Agnostic Backend Engineer")`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=500&lines=Python+today%2C+Node.js+yesterday%2C+.NET+before;The+language+is+just+a+tool;Fundamentals+are+forever" alt="Typing SVG" />
-
 </div>
-
----
 
 ## `whoami`
 
@@ -43,95 +38,60 @@ class BessGates:
         """
 ```
 
----
+## `tree ./skills`
 
-## `ls -la ./skills`
+The language is just a tool. The fundamentals are the roots.
 
-<table>
-<tr>
-<td valign="top" width="33%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/skills.svg#still"><img src="assets/skills.svg" width="100%" alt="Three Christmas trees: Python today, Node.js yesterday, C# and .NET before that. A toy train carries the databases and infrastructure past them, and the roots under the snow are the fundamentals."></picture>
 
-### 🐍 Python World
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square&logoColor=white)
+<details>
+<summary>The same tree as text</summary>
 
-</td>
-<td valign="top" width="33%">
+```
+./skills
+├── python            today
+│   ├── FastAPI
+│   ├── SQLAlchemy
+│   └── Alembic
+├── node.js           yesterday
+│   ├── NestJS
+│   ├── Express
+│   └── BullMQ
+├── dotnet            before that
+│   ├── C#
+│   ├── ASP.NET Core
+│   ├── EF Core
+│   └── SignalR
+├── train             databases and infrastructure
+│   ├── PostgreSQL, MySQL, SQL Server, MongoDB, Redis
+│   └── Docker, GCP, AWS
+└── roots             what actually matters
+    ├── OOP, SOLID, design patterns, clean architecture
+    ├── data structures, algorithms
+    └── microservices, REST APIs
+```
 
-### 🟢 Node.js World
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-FF6B6B?style=flat-square&logoColor=white)
+</details>
 
-</td>
-<td valign="top" width="33%">
+## `git log`
 
-### 🟣 .NET World
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+1,051 contributions from January to 23 December 2026, one bar of ice per week. Git lists the newest commit first, so the ski run starts in December.
 
-</td>
-</tr>
-</table>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/year.svg#still"><img src="assets/year.svg" width="100%" alt="My weekly GitHub contributions in 2026 drawn as a snowy ski run at sunrise. Santa Claude skis down from December to January, and a chairlift carries everyone back up. A flag marks the best day, with 18 contributions in September."></picture>
 
-### 🗄️ Databases & Infrastructure
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+## `ls ./under-the-tree`
 
-### 🧠 The Fundamentals (What Actually Matters)
-![OOP](https://img.shields.io/badge/OOP-2C3E50?style=flat-square)
-![SOLID](https://img.shields.io/badge/SOLID-2C3E50?style=flat-square)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-2C3E50?style=flat-square)
-![Data Structures](https://img.shields.io/badge/Data_Structures-2C3E50?style=flat-square)
-![Algorithms](https://img.shields.io/badge/Algorithms-2C3E50?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-2C3E50?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST_APIs-2C3E50?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2C3E50?style=flat-square)
-
----
-
-## 📺 Content Creator
-
-I create **educational content in Arabic** for developers — sharing what I learn about backend development, AI tools, and career growth.
+I create **educational content in Arabic** for developers: what I learn about backend development, AI tools, and career growth. The goal is to help junior developers level up.
 
 <div align="center">
 
-helping junior developers level up 🚀
+<a href="https://youtube.com/@Bess_Gates"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/youtube.svg#still"><img src="assets/youtube.svg" width="279" alt="YouTube"></picture></a><a href="https://linkedin.com/in/bess-gates"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/linkedin.svg#still"><img src="assets/linkedin.svg" width="279" alt="LinkedIn"></picture></a><a href="https://x.com/MrXroboT"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/x.svg#still"><img src="assets/x.svg" width="279" alt="X"></picture></a>
 
 </div>
 
----
+## `sleep`
 
-## `cat ./stats.md`
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrXrobot26&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" width="49%" />
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bess-gates)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MrXroboT)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Bess_Gates)
-
-</div>
-
----
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sleep.svg#still"><img src="assets/sleep.svg" width="100%" alt="Indoors by the fire, Santa Claude naps in an armchair beside a sleeping cat. The banner over the mantel says happy new year in Arabic, and the clock is a few minutes from 2027."></picture>
 
 <div align="center">
 
@@ -139,6 +99,6 @@ helping junior developers level up 🚀
 "أي لغة هتتعلمها، المهم تفهم الـ concepts صح"
 ```
 
-![](https://komarev.com/ghpvc/?username=mrXrobot26&color=58a6ff&style=flat-square&label=visitors)
+![Visitors](https://komarev.com/ghpvc/?username=mrXrobot26&color=b81f38&style=flat-square&label=visitors)
 
 </div>
